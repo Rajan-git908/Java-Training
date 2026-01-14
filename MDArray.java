@@ -5,7 +5,7 @@ public class MDArray {
             {"Ashish", "9819877892", "ashish@gmail.com", "Rangeli", "BIT"},
             {"Hemant", "9819877893", "hemant@gmail.com", "Morang", "BIT"},
             {"Nabin", "9819877894", "nabin@gmail.com", "Morang", "BIT"},
-            {"Raju"," 9819877895", "raju@gmail.com", "Morang", "BCA"},
+            {"Raju", "9819877895", "raju@gmail.com", "Morang", "BCA"},
             {"Bibek", "9819877896", "bibek@gmail.com", "Sarlahi", "BIT"},
             {"Sanjay", "9819877897", "sanjay@gmail.com", "Morang", "BCA"},
             {"Anisha", "9819877898", "anisha@gmail.com", "Morang", "BIT"},
@@ -70,12 +70,11 @@ public class MDArray {
 
         System.out.println("\nPrinting using loops:");
         for (int i = 0; i < Students.length; i++) {
-            System.out.println(Students[i][0] + "\t" 
-            + Students[i][1] + "\t" 
-            + Students[i][2] + "\t" 
-            + Students[i][3] + "\t" 
-            + Students[i][4]);
+            for(int j=0;j<Students[i].length;j++){
+            System.out.print(Students[i][j] + "\t");
         }
+        System.out.println();
     }
-    
+
+}
 }
